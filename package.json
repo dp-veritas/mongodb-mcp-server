@@ -1,0 +1,36 @@
+{
+  "name": "mongodb-mcp-server-readonly",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for MongoDB - enables LLMs to query and analyze MongoDB databases without modification capabilities",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "npx @modelcontextprotocol/inspector",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mcp",
+    "mongodb",
+    "database",
+    "llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "mongodb": "^6.3.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^0.1.0",
+    "@types/node": "^20.10.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
